@@ -3,7 +3,7 @@ import { initialPosts, initialServices, initialInquiries, initialSiteConfig, ini
 import { supabase, isSupabaseConfigured } from './supabase';
 
 const STORAGE_KEYS = {
-  POSTS: 'gmq_portal_posts_v4',
+  POSTS: 'gmq_portal_posts_v5',
   SERVICES: 'gmq_portal_services_v4',
   INQUIRIES: 'gmq_portal_inquiries_v3',
   CONFIG: 'gmq_portal_config_v3',

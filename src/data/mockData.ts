@@ -42,6 +42,22 @@ import wakafLahan1 from '../assets/wakaf/aset-wakaf-1.jpg';
 import wakafLahan2 from '../assets/wakaf/aset-wakaf-2.jpg';
 import wakafMushaf from '../assets/wakaf/wakaf-mushaf.jpg';
 
+// Foto Resmi Wisuda III GMQ (Maret 2026)
+import fotoUtamaWisuda from '../assets/wisuda-3-gmq-2026/foto_utama_wisuda.jpg';
+
+const wisudaModules = import.meta.glob('../assets/wisuda-3-gmq-2026/*.{jpg,jpeg,png}', {
+  eager: true,
+  import: 'default'
+}) as Record<string, string>;
+
+export const wisudaGalleryPhotos: string[] = [
+  fotoUtamaWisuda,
+  ...Object.entries(wisudaModules)
+    .filter(([path]) => !path.endsWith('foto_utama_wisuda.jpg'))
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([, url]) => url)
+];
+
 export const initialSiteConfig: SiteConfig = {
   site_name: "Yayasan Griya Mahir Al-Qur'an (YGMQ)",
   tagline: "Membina Generasi Qur'ani yang Berkarakter, Mahir Membaca, Menghafal, dan Mengamalkan Al-Qur'an",
@@ -294,7 +310,8 @@ Dalam sambutannya, Pendiri Yayasan Ustadz Ahmad Jaeni, M.A. bersama Ketua Yayasa
 Acara dimeriahkan dengan tasmi' hafalan Juz 30 dan juz pilihan, penampilan rebana serta seni islami santri PAUDQu dan SDQu, dan penyerahan syahadah kepada para wisudawan.`,
     category: 'Berita Yayasan',
     author: 'Bidang Pendidikan YGMQ',
-    featured_image: sdqu1,
+    featured_image: fotoUtamaWisuda,
+    gallery: wisudaGalleryPhotos,
     status: 'published',
     views_count: 1250,
     created_at: '2026-11-20T10:30:00Z',

@@ -18,6 +18,7 @@ import {
 import { useServices } from '../../hooks/useServices';
 import { usePosts } from '../../hooks/usePosts';
 import { useInquiries } from '../../hooks/useInquiries';
+import { wisudaGalleryPhotos } from '../../data/mockData';
 import type { ServiceItem } from '../../types';
 import logoImg from '../../assets/Logo_YGMQ_Transparan.png';
 import sampleHomeAbout from '../../assets/sdqu/GMQ-SDQU-04.jpg';
@@ -524,6 +525,42 @@ export const HomePage: React.FC = () => {
                   </div>
                 </div>
               </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 6B. Galeri Dokumentasi Wisuda III GMQ (Maret 2026) */}
+      <section style={{ padding: '4rem 0', background: '#ffffff', borderTop: '1px solid var(--border-subtle)' }}>
+        <div className="container">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '1rem', marginBottom: '2rem' }}>
+            <div>
+              <span className="badge badge-gold" style={{ marginBottom: '0.5rem' }}>Dokumentasi Wisuda III</span>
+              <h2 style={{ fontSize: '2rem', color: 'var(--color-blue)', margin: 0, fontWeight: 800 }}>
+                Galeri Wisuda III Griya Mahir Al-Qur'an (2026)
+              </h2>
+            </div>
+            <Link to="/berita/wisuda-iii-griya-mahir-al-quran-2026" className="btn btn-outline" style={{ gap: '0.4rem', fontWeight: 700 }}>
+              <span>Lihat Seluruh {wisudaGalleryPhotos.length} Foto</span>
+              <ChevronRight size={16} />
+            </Link>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem' }}>
+            {wisudaGalleryPhotos.slice(0, 6).map((photoUrl, idx) => (
+              <Link
+                key={idx}
+                to="/berita/wisuda-iii-griya-mahir-al-quran-2026"
+                className="card card-prestige"
+                style={{ overflow: 'hidden', display: 'block', height: '180px' }}
+              >
+                <img
+                  src={photoUrl}
+                  alt={`Dokumentasi Wisuda III GMQ 2026 - ${idx + 1}`}
+                  loading="lazy"
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                />
+              </Link>
             ))}
           </div>
         </div>

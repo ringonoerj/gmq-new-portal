@@ -20,6 +20,7 @@ export interface Post {
   category: string;
   author: string;
   featured_image: string;
+  gallery?: string[];
   video_url?: string;
   status: PostStatus;
   views_count: number;
