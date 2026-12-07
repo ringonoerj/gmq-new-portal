@@ -3,11 +3,11 @@ import { initialPosts, initialServices, initialInquiries, initialSiteConfig, ini
 import { supabase, isSupabaseConfigured } from './supabase';
 
 const STORAGE_KEYS = {
-  POSTS: 'gmq_portal_posts_v3',
-  SERVICES: 'gmq_portal_services_v3',
-  INQUIRIES: 'gmq_portal_inquiries_v2',
-  CONFIG: 'gmq_portal_config_v2',
-  WAKAF: 'gmq_portal_wakaf_v1'
+  POSTS: 'gmq_portal_posts_v4',
+  SERVICES: 'gmq_portal_services_v4',
+  INQUIRIES: 'gmq_portal_inquiries_v3',
+  CONFIG: 'gmq_portal_config_v3',
+  WAKAF: 'gmq_portal_wakaf_v2'
 };
 
 // Helper untuk membaca dari localStorage atau inisialisasi dengan mock data awal

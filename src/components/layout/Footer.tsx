@@ -72,31 +72,31 @@ export const Footer: React.FC = () => {
               <li>
                 <Link to="/layanan" style={{ color: '#c5e2be', display: 'flex', alignItems: 'center', gap: '0.4rem', transition: 'color 0.2s' }}>
                   <CheckCircle2 size={14} color="var(--color-gold)" />
-                  <span>Kuttab Tahfidz Anak (Usia 5-12 Thn)</span>
+                  <span>PAUD Al-Qur'an (PAUDQu GMQ)</span>
                 </Link>
               </li>
               <li>
                 <Link to="/layanan" style={{ color: '#c5e2be', display: 'flex', alignItems: 'center', gap: '0.4rem', transition: 'color 0.2s' }}>
                   <CheckCircle2 size={14} color="var(--color-gold)" />
-                  <span>Ma'had Tahfidz Boarding (SMP/SMA)</span>
+                  <span>SD Al-Qur'an (SDQu GMQ)</span>
                 </Link>
               </li>
               <li>
                 <Link to="/layanan" style={{ color: '#c5e2be', display: 'flex', alignItems: 'center', gap: '0.4rem', transition: 'color 0.2s' }}>
                   <CheckCircle2 size={14} color="var(--color-gold)" />
-                  <span>Griya Tahsin Dewasa & Eksekutif</span>
+                  <span>Rumah Tahfidz Al-Qur'an (RTQ GMQ)</span>
                 </Link>
               </li>
               <li>
                 <Link to="/layanan" style={{ color: '#c5e2be', display: 'flex', alignItems: 'center', gap: '0.4rem', transition: 'color 0.2s' }}>
                   <CheckCircle2 size={14} color="var(--color-gold)" />
-                  <span>Rumah Tahfidz Balita & Anak (RTBA)</span>
+                  <span>Majelis Ta'lim Al-Qur'an (MTQ GMQ)</span>
                 </Link>
               </li>
               <li>
                 <Link to="/layanan" style={{ color: '#c5e2be', display: 'flex', alignItems: 'center', gap: '0.4rem', transition: 'color 0.2s' }}>
                   <CheckCircle2 size={14} color="var(--color-gold)" />
-                  <span>Dauroh Sanad Matan Al-Jazariyyah</span>
+                  <span>Klinik Al-Qur'an (KLINIKQu) & Travel</span>
                 </Link>
               </li>
             </ul>
@@ -175,10 +175,10 @@ export const Footer: React.FC = () => {
                 Rekening Infaq & Wakaf Santri
               </span>
               <div style={{ fontSize: '1.05rem', color: '#ffffff', fontWeight: 800, letterSpacing: '0.03em' }}>
-                BSI: 7188 9900 12
+                BSI: 7149283751
               </div>
               <span style={{ fontSize: '0.75rem', color: '#b9dbb3', display: 'block', marginTop: '2px' }}>
-                a.n. Yayasan Griya Mahir Al-Qur'an
+                a.n. GRIYA MAHIR AL QURAN YYS
               </span>
             </div>
 

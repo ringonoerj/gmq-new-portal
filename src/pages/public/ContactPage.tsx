@@ -127,8 +127,8 @@ export const ContactPage: React.FC = () => {
                   <div>
                     <h4 style={{ fontSize: '1rem', marginBottom: '0.35rem', color: 'var(--color-blue)', fontWeight: 700 }}>Jam Layanan Administrasi</h4>
                     <p style={{ fontSize: '0.875rem', color: 'var(--text-muted)', margin: 0, lineHeight: 1.6 }}>
-                      Senin - Sabtu: 08:00 - 16:30 WIB<br />
-                      Ahad / Libur Nasional: Konfirmasi via WhatsApp
+                      Senin – Sabtu: 08.00 – 16.30 WIB<br />
+                      Hari Ahad & Libur Nasional: Melalui janji temu WhatsApp
                     </p>
                   </div>
                 </div>
@@ -202,13 +202,13 @@ export const ContactPage: React.FC = () => {
                       onChange={(e) => setForm({ ...form, subject: e.target.value })}
                     >
                       <option value="">-- Pilih Keperluan --</option>
-                      <option value="Pendaftaran Kuttab Tahfidz (Formal Usia 5-12 Thn)">Pendaftaran Kuttab Tahfidz (Formal Usia 5-12 Thn)</option>
-                      <option value="Pendaftaran Ma'had Boarding Putra/Putri (SMP/SMA)">Pendaftaran Ma'had Boarding Putra/Putri (SMP/SMA)</option>
-                      <option value="Pendaftaran Griya Tahsin Dewasa & Eksekutif">Pendaftaran Griya Tahsin Dewasa & Eksekutif</option>
-                      <option value="Pendaftaran Rumah Tahfidz Balita & Anak">Pendaftaran Rumah Tahfidz Balita & Anak</option>
-                      <option value="Pendaftaran Dauroh Sanad Matan Al-Jazariyyah">Pendaftaran Dauroh Sanad Matan Al-Jazariyyah</option>
-                      <option value="Infaq & Sedekah Operasional Santri">Infaq & Sedekah Operasional Santri</option>
-                      <option value="Wakaf Pembangunan Asrama & Sarana Belajar">Wakaf Pembangunan Asrama & Sarana Belajar</option>
+                      <option value="Pendaftaran PAUD Al-Qur'an (PAUDQu GMQ)">Pendaftaran PAUD Al-Qur'an (PAUDQu GMQ)</option>
+                      <option value="Pendaftaran SD Al-Qur'an (SDQu GMQ)">Pendaftaran SD Al-Qur'an (SDQu GMQ)</option>
+                      <option value="Pendaftaran Rumah Tahfidz Al-Qur'an (RTQ GMQ)">Pendaftaran Rumah Tahfidz Al-Qur'an (RTQ GMQ)</option>
+                      <option value="Pendaftaran Majelis Ta'lim Al-Qur'an (MTQ GMQ)">Pendaftaran Majelis Ta'lim Al-Qur'an (MTQ GMQ)</option>
+                      <option value="Pendaftaran Klinik Al-Qur'an (KLINIKQu) & Dauroh Sanad">Pendaftaran Klinik Al-Qur'an (KLINIKQu) & Dauroh Sanad</option>
+                      <option value="Layanan GMQ Travel & Rihlah Qur'ani">Layanan GMQ Travel & Rihlah Qur'ani</option>
+                      <option value="Infaq, Sedekah & Wakaf Produktif YGMQ">Infaq, Sedekah & Wakaf Produktif YGMQ</option>
                     </select>
                   </div>
 
@@ -240,9 +240,9 @@ export const ContactPage: React.FC = () => {
                     <Heart size={15} color="var(--color-gold-dark)" /> Rekening Donasi & Wakaf Yayasan GMQ:
                   </span>
                   <div style={{ fontSize: '1.05rem', color: 'var(--color-blue)', fontWeight: 900, marginTop: '0.35rem', letterSpacing: '0.04em' }}>
-                    Bank Syariah Indonesia (BSI): 7188 9900 12
+                    Bank Syariah Indonesia (BSI): 7149283751
                   </div>
-                  <small style={{ color: 'var(--text-muted)', fontSize: '0.8rem', fontWeight: 600 }}>a.n. Yayasan Griya Mahir Al-Qur'an</small>
+                  <small style={{ color: 'var(--text-muted)', fontSize: '0.8rem', fontWeight: 600 }}>a.n. GRIYA MAHIR AL QURAN YYS</small>
                 </div>
               </div>
             </div>

@@ -37,6 +37,10 @@ export interface ServiceItem {
   full_desc: string;
   features: string[];
   image_url?: string;
+  gallery?: string[];
+  head_unit?: string;
+  schedule?: string;
+  student_count?: string;
   video_url?: string;
 }
 

@@ -275,9 +275,41 @@ export const ServicesPage: React.FC = () => {
               {activeModalUnit.title}
             </h3>
 
-            <p style={{ color: 'var(--text-muted)', fontSize: '0.925rem', lineHeight: '1.65', marginBottom: '1.5rem' }}>
+            <p style={{ color: 'var(--text-muted)', fontSize: '0.925rem', lineHeight: '1.65', marginBottom: '1.25rem' }}>
               {activeModalUnit.full_desc}
             </p>
+
+            {(activeModalUnit.head_unit || activeModalUnit.schedule || activeModalUnit.student_count) && (
+              <div style={{ background: 'var(--color-green-subtle)', padding: '1rem 1.25rem', borderRadius: 'var(--radius-md)', marginBottom: '1.5rem', display: 'flex', flexDirection: 'column', gap: '0.4rem', fontSize: '0.85rem' }}>
+                {activeModalUnit.head_unit && (
+                  <div><strong style={{ color: 'var(--color-blue)' }}>Pimpinan Unit:</strong> <span style={{ color: 'var(--text-main)' }}>{activeModalUnit.head_unit}</span></div>
+                )}
+                {activeModalUnit.schedule && (
+                  <div><strong style={{ color: 'var(--color-blue)' }}>Jadwal Layanan:</strong> <span style={{ color: 'var(--text-main)' }}>{activeModalUnit.schedule}</span></div>
+                )}
+                {activeModalUnit.student_count && (
+                  <div><strong style={{ color: 'var(--color-blue)' }}>Kapasitas / Santri:</strong> <span style={{ color: 'var(--text-main)' }}>{activeModalUnit.student_count}</span></div>
+                )}
+              </div>
+            )}
+
+            {activeModalUnit.gallery && activeModalUnit.gallery.length > 0 && (
+              <div style={{ marginBottom: '1.5rem' }}>
+                <h4 style={{ fontSize: '0.9rem', color: 'var(--color-blue)', marginBottom: '0.6rem', fontWeight: 700 }}>
+                  Dokumentasi Kegiatan Unit:
+                </h4>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(110px, 1fr))', gap: '0.6rem' }}>
+                  {activeModalUnit.gallery.map((imgSrc, idx) => (
+                    <img
+                      key={idx}
+                      src={imgSrc}
+                      alt={`${activeModalUnit.title} ${idx + 1}`}
+                      style={{ width: '100%', height: '80px', objectFit: 'cover', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border-subtle)' }}
+                    />
+                  ))}
+                </div>
+              </div>
+            )}
 
             <h4 style={{ fontSize: '0.95rem', color: 'var(--color-blue)', marginBottom: '0.75rem', fontWeight: 700 }}>
               Rincian Kurikulum & Fasilitas Program:

@@ -47,7 +47,7 @@ export const AdminWakafTab: React.FC<AdminWakafTabProps> = ({
     collected_amount: 0,
     donaturs_count: 0,
     bank_name: 'Bank Syariah Indonesia (BSI)',
-    bank_account: '7188 9900 12',
+    bank_account: '7149283751',
     bank_holder: "Yayasan Griya Mahir Al-Qur'an (Wakaf)",
     status: 'active' as WakafStatus
   };

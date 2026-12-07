@@ -20,7 +20,7 @@ import { usePosts } from '../../hooks/usePosts';
 import { useInquiries } from '../../hooks/useInquiries';
 import type { ServiceItem } from '../../types';
 import logoImg from '../../assets/Logo_YGMQ_Transparan.png';
-import sampleHomeAbout from '../../assets/sample_image_2.jpeg';
+import sampleHomeAbout from '../../assets/sdqu/GMQ-SDQU-04.jpg';
 
 export const HomePage: React.FC = () => {
   const { services } = useServices();
@@ -110,7 +110,7 @@ export const HomePage: React.FC = () => {
               </h1>
 
               <p style={{ fontSize: '1.1rem', lineHeight: '1.75', color: 'var(--text-muted)', marginBottom: '2.25rem' }}>
-                Lembaga pendidikan Al-Qur'an terpadu yang membina santri dari usia dini hingga dewasa melalui <strong>Unit Formal</strong> (Kuttab & Ma'had Boarding) dan <strong>Unit Non-Formal</strong> (Griya Tahsin, Rumah Tahfidz Balita, & Dauroh Sanad).
+                Lembaga pendidikan Al-Qur'an terpadu di Cileungsi, Bogor yang membina umat dari usia dini hingga dewasa melalui <strong>Unit Formal</strong> (PAUDQu & SDQu) serta <strong>Unit Non-Formal</strong> (Rumah Tahfidz, Majelis Ta'lim, KlinikQu, Wakaf & Travel).
               </p>
 
               <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
@@ -236,12 +236,12 @@ export const HomePage: React.FC = () => {
               <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600 }}>Target Hafalan Mutqin Bersanad</div>
             </div>
             <div style={{ borderRight: '1px solid var(--border-subtle)', padding: '0.5rem' }}>
-              <div style={{ fontSize: '2.35rem', fontWeight: 800, color: 'var(--color-gold-dark)' }}>5 UNIT</div>
-              <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600 }}>Pendidikan Formal & Non-Formal</div>
+              <div style={{ fontSize: '2.35rem', fontWeight: 800, color: 'var(--color-gold-dark)' }}>6 UNIT</div>
+              <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600 }}>Pendidikan, Dakwah & Wakaf</div>
             </div>
             <div style={{ borderRight: '1px solid var(--border-subtle)', padding: '0.5rem' }}>
-              <div style={{ fontSize: '2.35rem', fontWeight: 800, color: 'var(--color-green)' }}>850+</div>
-              <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600 }}>Santri Aktif & Alumni Wisuda</div>
+              <div style={{ fontSize: '2.35rem', fontWeight: 800, color: 'var(--color-green)' }}>217+</div>
+              <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600 }}>Santri & Jama'ah Aktif</div>
             </div>
             <div style={{ padding: '0.5rem' }}>
               <div style={{ fontSize: '2.35rem', fontWeight: 800, color: 'var(--color-blue)' }}>100%</div>
@@ -609,12 +609,12 @@ export const HomePage: React.FC = () => {
                   required
                 >
                   <option value="">-- Pilih Unit / Program --</option>
-                  <option value="PSB Kuttab Tahfidz (Formal Usia 5-12 Thn)">Kuttab Tahfidz (Formal Usia 5-12 Thn)</option>
-                  <option value="PSB Ma'had Boarding Putra/Putri (SMP/SMA)">Ma'had Boarding Putra/Putri (SMP/SMA)</option>
-                  <option value="Griya Tahsin & Talaqqi Dewasa/Eksekutif">Griya Tahsin & Talaqqi Dewasa/Eksekutif</option>
-                  <option value="Rumah Tahfidz Balita & Anak">Rumah Tahfidz Balita & Anak</option>
-                  <option value="Dauroh Sanad Al-Jazariyyah & Guru Quran">Dauroh Sanad Al-Jazariyyah & Guru Quran</option>
-                  <option value="Infaq & Wakaf Pembangunan Pesantren">Infaq & Wakaf Pembangunan Pesantren</option>
+                  <option value="PSB PAUD Al-Qur'an (PAUDQu GMQ)">PAUD Al-Qur'an (PAUDQu GMQ)</option>
+                  <option value="PSB SD Al-Qur'an (SDQu GMQ)">SD Al-Qur'an (SDQu GMQ)</option>
+                  <option value="PSB Rumah Tahfidz Al-Qur'an (RTQ GMQ)">Rumah Tahfidz Al-Qur'an (RTQ GMQ)</option>
+                  <option value="Majelis Ta'lim Al-Qur'an (MTQ GMQ)">Majelis Ta'lim Al-Qur'an (MTQ GMQ)</option>
+                  <option value="Klinik Al-Qur'an (KLINIKQu) & Dauroh Sanad">Klinik Al-Qur'an (KLINIKQu) & Dauroh Sanad</option>
+                  <option value="Infaq, Wakaf & GMQ Travel">Infaq, Wakaf & GMQ Travel</option>
                 </select>
               </div>
 

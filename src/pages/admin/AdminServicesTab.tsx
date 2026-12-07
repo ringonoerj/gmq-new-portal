@@ -169,7 +169,7 @@ export const AdminServicesTab: React.FC<AdminServicesTabProps> = ({
             Manajemen Unit Pendidikan GMQ
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', margin: 0 }}>
-            Kelola jenjang pendidikan formal (Kuttab, Ma'had Boarding) dan program non-formal (Tahsin Dewasa, RTBA, Dauroh Sanad).
+            Kelola unit pendidikan formal (PAUDQu, SDQu) dan program non-formal (RTQ, MTQ, KLINIKQu, Wakaf & Travel).
           </p>
         </div>
 
@@ -369,7 +369,7 @@ export const AdminServicesTab: React.FC<AdminServicesTabProps> = ({
                   type="text" 
                   className="form-input" 
                   required 
-                  placeholder="Contoh: Kuttab Tahfidz Griya Mahir Al-Qur'an (Usia 5-12 Thn)"
+                  placeholder="Contoh: SD Al-Qur'an (SDQu GMQ)"
                   value={form.title}
                   onChange={(e) => handleTitleChange(e.target.value)}
                 />

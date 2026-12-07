@@ -5,7 +5,7 @@ import { useSiteConfig } from '../../hooks/useSiteConfig';
 export const WhatsAppButton: React.FC = () => {
   const { config } = useSiteConfig();
   const cleanPhone = config.whatsapp.replace(/[^0-9]/g, '');
-  const waUrl = `https://wa.me/${cleanPhone}?text=Halo%20Tim%20GMQ,%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20portal%20dan%20solusi%20enterprise.`;
+  const waUrl = `https://wa.me/${cleanPhone}?text=Assalamu'alaikum%20Sekretariat%20Yayasan%20Griya%20Mahir%20Al-Qur'an%20(YGMQ),%20saya%20ingin%20berkonsultasi%20mengenai%20program%20pendidikan%20dan%20layanan%20GMQ.`;
 
   return (
     <a

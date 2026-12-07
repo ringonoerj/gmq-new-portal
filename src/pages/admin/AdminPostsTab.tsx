@@ -400,7 +400,7 @@ export const AdminPostsTab: React.FC<AdminPostsTabProps> = ({
                   type="text" 
                   className="form-input" 
                   required 
-                  placeholder="Contoh: Pembukaan PSB Gelombang II Kuttab Tahfidz GMQ"
+                  placeholder="Contoh: Pembukaan PSB Gelombang II PAUDQu & SDQu GMQ"
                   value={form.title}
                   onChange={(e) => handleTitleChange(e.target.value)}
                 />

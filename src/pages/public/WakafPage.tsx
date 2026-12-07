@@ -80,7 +80,7 @@ export const WakafPage: React.FC = () => {
       `Mohon dibantu pencatatan dan penerbitan Sertifikat Wakaf resmi. Jazakumullah khairan katsiran.`;
 
     const encoded = encodeURIComponent(message);
-    window.open(`https://wa.me/6281288990011?text=${encoded}`, '_blank');
+    window.open(`https://wa.me/6285770146814?text=${encoded}`, '_blank');
   };
 
   const openDonateModal = (item: WakafProgram, tab: 'qris' | 'bank' | 'confirm' | 'certificate' = 'bank') => {

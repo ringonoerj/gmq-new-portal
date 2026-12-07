@@ -11,7 +11,8 @@ import {
   HeartHandshake
 } from 'lucide-react';
 import logoImg from '../../assets/Logo_YGMQ_Transparan.png';
-import sampleAboutKegiatan from '../../assets/sample_image_3.jpeg';
+import { foundationProfileData } from '../../data/mockData';
+import sampleAboutKegiatan from '../../assets/majlis_taklim/GMQ-MTQ-02.jpg';
 
 export const AboutPage: React.FC = () => {
   return (
@@ -66,10 +67,10 @@ export const AboutPage: React.FC = () => {
                 Membangun Generasi Huffadz yang Beradab dan Visioner
               </h2>
               <p style={{ color: 'var(--text-muted)', fontSize: '1rem', lineHeight: '1.8', marginBottom: '1rem' }}>
-                Yayasan Griya Mahir Al-Qur'an didirikan dengan cita-cita luhur membumikan Al-Qur'an di tengah masyarakat modern. Kami memandang Al-Qur'an bukan sekadar bacaan untuk dihafal, melainkan pedoman hidup (*hudan lin-naas*) yang membentuk integritas karakter, kecerdasan intelektual, dan ketangguhan mental santri.
+                Yayasan Griya Mahir Al-Qur'an (YGMQ) lahir dari kepedulian mendalam para pendiri dan asatidz—dirintis oleh Ustadz Ahmad Jaeni, M.A. bersama para penggerak dakwah—terhadap pentingnya pendidikan Al-Qur'an yang berkualitas, terstruktur, dan berkesinambungan di Cileungsi, Kabupaten Bogor.
               </p>
               <p style={{ color: 'var(--text-muted)', fontSize: '1rem', lineHeight: '1.8', marginBottom: '1.5rem' }}>
-                Melalui ekosistem terpadu, yayasan mengintegrasikan pendidikan formal yang terakreditasi dengan tradisi keilmuan pesantren bersanad. Para santri didampingi musyrif mukim 24 jam dalam lingkungan yang asri, islami, dan kondusif.
+                Melalui sinergi antara metode pengajaran Al-Qur'an bersanad yang sistematis, pembinaan adab islami, serta tata kelola berbasis teknologi modern (GMQ Super App & Portal Digital), YGMQ berbadan hukum resmi (SK Kemenkumham RI No. AHU-0022753.AH.01.04.Tahun 2020) menaungi 6 unit pendidikan, dakwah, dan pemberdayaan umat.
               </p>
 
               <div style={{ display: 'flex', gap: '2rem', borderTop: '1px solid var(--border-subtle)', paddingTop: '1.5rem' }}>
@@ -78,8 +79,8 @@ export const AboutPage: React.FC = () => {
                   <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600 }}>Sanad Riwayat Hafs 'An 'Ashim</div>
                 </div>
                 <div style={{ borderLeft: '1px solid var(--border-subtle)', paddingLeft: '2rem' }}>
-                  <div style={{ fontSize: '2.2rem', fontWeight: 800, color: 'var(--color-gold-dark)' }}>5 Unit</div>
-                  <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600 }}>Jenjang Balita hingga Dewasa</div>
+                  <div style={{ fontSize: '2.2rem', fontWeight: 800, color: 'var(--color-gold-dark)' }}>6 Unit</div>
+                  <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600 }}>PAUDQu, SDQu, RTQ, MTQ, KlinikQu & Wakaf/Travel</div>
                 </div>
               </div>
             </div>
@@ -124,7 +125,7 @@ export const AboutPage: React.FC = () => {
                 Visi Yayasan
               </h3>
               <p style={{ color: 'var(--text-muted)', fontSize: '1.05rem', lineHeight: '1.75' }}>
-                "Menjadi pusat rujukan pendidikan Al-Qur'an terdepan yang melahirkan generasi huffadz mahir, berakhlak mulia, berwawasan global, dan berkhidmah untuk kejayaan umat Islam."
+                "{foundationProfileData.visi}"
               </p>
             </div>
 
@@ -148,22 +149,12 @@ export const AboutPage: React.FC = () => {
                 Misi Utama Yayasan
               </h3>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.85rem', color: 'var(--text-muted)', fontSize: '0.95rem', lineHeight: '1.6' }}>
-                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
-                  <span style={{ color: 'var(--color-green)', fontWeight: 800, marginTop: '2px' }}>✓</span>
-                  <span>Menyelenggarakan pendidikan tahfidz Al-Qur'an 30 juz dengan standar tajwid riwayat Hafs bersanad muttashil.</span>
-                </li>
-                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
-                  <span style={{ color: 'var(--color-green)', fontWeight: 800, marginTop: '2px' }}>✓</span>
-                  <span>Mengintegrasikan kurikulum pendidikan nasional dengan penanaman adab dan tsaqafah islamiyyah.</span>
-                </li>
-                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
-                  <span style={{ color: 'var(--color-green)', fontWeight: 800, marginTop: '2px' }}>✓</span>
-                  <span>Membuka akses pembelajaran tahsin Al-Qur'an bagi masyarakat luas dari jenjang balita, anak, hingga eksekutif.</span>
-                </li>
-                <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
-                  <span style={{ color: 'var(--color-green)', fontWeight: 800, marginTop: '2px' }}>✓</span>
-                  <span>Mengembangkan program beasiswa kader dakwah bagi para penghafal Al-Qur'an berprestasi dan yatim dhuafa.</span>
-                </li>
+                {foundationProfileData.misi.map((misiItem, idx) => (
+                  <li key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
+                    <span style={{ color: 'var(--color-green)', fontWeight: 800, marginTop: '2px' }}>✓</span>
+                    <span>{misiItem}</span>
+                  </li>
+                ))}
               </ul>
             </div>
 
@@ -216,6 +207,67 @@ export const AboutPage: React.FC = () => {
               <p style={{ color: 'var(--text-muted)', fontSize: '0.875rem', lineHeight: '1.6', margin: 0 }}>
                 Siap mengamalkan dan mengajarkan Al-Qur'an untuk membimbing keluarga serta masyarakat luas.
               </p>
+            </div>
+          </div>
+
+          {/* Struktur Pengurus & Pimpinan Unit */}
+          <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
+            <span className="badge badge-emerald" style={{ marginBottom: '0.5rem' }}>Tata Kelola Organisasi</span>
+            <h2 style={{ fontSize: '2.1rem', color: 'var(--color-blue)', margin: 0, fontWeight: 800 }}>
+              Susunan Pengurus & Pimpinan Unit YGMQ
+            </h2>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(270px, 1fr))', gap: '1.25rem', marginBottom: '4.5rem' }}>
+            {foundationProfileData.leadership.map((item, idx) => (
+              <div key={idx} className="card card-prestige" style={{ padding: '1.35rem', background: '#ffffff', borderLeft: '4px solid var(--color-green)' }}>
+                <div style={{ fontSize: '0.75rem', fontWeight: 800, color: 'var(--color-green-dark)', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '0.25rem' }}>
+                  {item.role}
+                </div>
+                <div style={{ fontSize: '1.02rem', fontWeight: 800, color: 'var(--color-blue)', marginBottom: '0.25rem' }}>
+                  {item.name}
+                </div>
+                <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
+                  {item.scope}
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Legalitas Resmi & Inovasi Digital */}
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2rem', marginBottom: '4.5rem' }}>
+            <div className="card card-prestige" style={{ padding: '2rem', background: '#ffffff', borderTop: '5px solid var(--color-blue)' }}>
+              <h3 style={{ fontSize: '1.3rem', color: 'var(--color-blue)', marginBottom: '1.25rem', fontWeight: 800 }}>
+                Data Legalitas & Administrasi Resmi
+              </h3>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+                {foundationProfileData.legalitas.map((leg, idx) => (
+                  <div key={idx} style={{ borderBottom: '1px solid var(--border-subtle)', paddingBottom: '0.65rem' }}>
+                    <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)', fontWeight: 600 }}>{leg.label}</div>
+                    <div style={{ fontSize: '0.92rem', color: 'var(--color-blue)', fontWeight: 700 }}>{leg.value}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="card card-prestige" style={{ padding: '2rem', background: '#ffffff', borderTop: '5px solid var(--color-gold)' }}>
+              <h3 style={{ fontSize: '1.3rem', color: 'var(--color-blue)', marginBottom: '1.25rem', fontWeight: 800 }}>
+                Metodologi & Transformasi Digital
+              </h3>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                {foundationProfileData.metodologi.slice(0, 2).map((met, idx) => (
+                  <div key={idx} style={{ background: 'var(--color-green-subtle)', padding: '0.85rem 1rem', borderRadius: 'var(--radius-md)' }}>
+                    <div style={{ fontSize: '0.9rem', fontWeight: 800, color: 'var(--color-green-dark)', marginBottom: '0.2rem' }}>{met.title}</div>
+                    <div style={{ fontSize: '0.83rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>{met.desc}</div>
+                  </div>
+                ))}
+                {foundationProfileData.digitalInovasi.map((dig, idx) => (
+                  <div key={idx} style={{ background: 'var(--color-blue-subtle)', padding: '0.85rem 1rem', borderRadius: 'var(--radius-md)' }}>
+                    <div style={{ fontSize: '0.9rem', fontWeight: 800, color: 'var(--color-blue)', marginBottom: '0.2rem' }}>{dig.title}</div>
+                    <div style={{ fontSize: '0.83rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>{dig.desc}</div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
 
